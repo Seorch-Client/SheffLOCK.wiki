@@ -3,7 +3,7 @@ Welcome to the SheffLOCK wiki!
 Here we will create a linked Glossary and index to the assets and requirements of the projects.
 
 **A**
-Aims
+[Aims](aims)
 
 **B**
 
