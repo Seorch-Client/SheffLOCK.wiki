@@ -12,5 +12,5 @@ Here we will create a linked Glossary and index to the assets and requirements o
 [Competitors](competitors)
 
 **W**
-[Web assets](web assets)
+[Web assets](web_assets)
 
