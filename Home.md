@@ -9,7 +9,7 @@ Here we will create a linked Glossary and index to the assets and requirements o
 
 
 **C**
-Competitors
+[Competitors](competitors)
 
 
 
